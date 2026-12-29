@@ -2,6 +2,8 @@
 
 A website uptime monitor that checks sites on a schedule and records downtime.
 
+**Live demo:** https://pulsewatch-4fap.onrender.com/ (may take about a minute to wake)
+
 ## Features
 - Accounts with hashed passwords and JWT; users see only their own websites
 - Scheduled checks with uptime percentage and response time
