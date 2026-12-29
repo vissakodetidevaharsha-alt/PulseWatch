@@ -9,7 +9,7 @@ A website uptime monitor that checks sites on a schedule and records downtime.
 - Blocks private network addresses to reduce SSRF risk
 
 ## Tech stack
-Python, FastAPI, SQLAlchemy, SQLite, HTML, CSS, JavaScript
+Python, FastAPI, SQLAlchemy, SQLite (local), MySQL-compatible TiDB (hosted), HTML, CSS, JavaScript
 
 ## Screenshot
 ![Dashboard](docs/dashboard.png)
